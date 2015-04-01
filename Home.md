@@ -1,5 +1,5 @@
 Welcome to the MVC_EmailSender wiki!
-By Carmel Schvartzman
+By Carmel Schvartzman for [The MVC Club](http://themvcclub.blogspot.co.il/)
 This code is the companion for the following Step-by-Step Tutorial:
 [http://themvcclub.blogspot.com/2015/04/how-to-send-emails-from-mvc-app-using-gmail-smtp.html](http://themvcclub.blogspot.com/2015/04/how-to-send-emails-from-mvc-app-using-gmail-smtp.html)
 
